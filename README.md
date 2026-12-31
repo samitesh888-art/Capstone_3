@@ -11,8 +11,7 @@
 This Power BI report helps East regional leadership track monthly sales, compare New York and Connecticut, identify leading product categories, and review the highest-revenue general-audience books and their authors.
 
 - **Report file** `Balcha_capstone3.pbix`
-- **Class workspace report** [Open the published report](REPLACE_WITH_CLASS_WORKSPACE_REPORT_URL)
-- **10-minute walkthrough** [Watch the project recording](REPLACE_WITH_RECORDING_URL)
+- **10-minute walkthrough** [Watch the project recording](https://drive.google.com/file/d/1081k6IUeAyb4hx08CfZ2T5RDh3WgLCkl/view?usp=sharing)
 
 ## Scope and method
 
